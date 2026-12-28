@@ -1,94 +1,44 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Ajay Jeevan Jose — AI Engineer · GenAI &amp; LLM Systems · Python · Azure" width="100%">
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" width="100%" alt="Hello, I'm Ajay Jeevan Jose, AI Engineer. Building AI that can show its sources.">
+</picture>
 
 <p align="center">
-  <a href="mailto:jeevsspace@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jeevsspace%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email">
-  </a>
-  &nbsp;
-  <a href="https://github.com/jeev-jo">
-    <img src="https://img.shields.io/badge/GitHub-jeev--jo-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=jeev-jo&style=for-the-badge&color=22d3ee&label=PROFILE+VIEWS" alt="Profile views">
+  AI Engineer at Rudhra Info Solutions, building AI that pharma quality and compliance teams can audit.
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<p align="center">
+  <a href="https://know-me-better-jeev.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ajay-jeevan-jose">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:jeevsspace@gmail.com">Email</a>
+</p>
 
-## 🧠 What I Do
+## What I build
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🤖 AI Applications &amp; Chatbots</h3>
-      <p align="center">AI-powered products and conversational systems built with <b>OpenAI</b>, <b>LangChain</b> &amp; <b>CrewAI</b></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📄 Document Intelligence</h3>
-      <p align="center">Processing &amp; extraction pipelines that turn unstructured documents into structured, usable data</p>
-    </td>
+    <td width="50%" valign="top"><b>RAG platforms</b><br>Search over regulated documents, with a citation on every result</td>
+    <td width="50%" valign="top"><b>Multi-agent systems</b><br>50+ agents checking pharma content against approved sources</td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧪 LLM Testing &amp; Agents</h3>
-      <p align="center">Evaluation harnesses and multi-agent frameworks for reliable, production-grade LLM systems</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">☁️ ML Pipelines on Azure</h3>
-      <p align="center">End-to-end pipelines with <b>Azure ML</b>, <b>Data Factory</b> &amp; <b>Synapse</b> — from ingestion to deployment</p>
-    </td>
+    <td width="50%" valign="top"><b>Fine-tuned models</b><br>Intent classifiers trained end to end and served on CPU</td>
+    <td width="50%" valign="top"><b>LLM evaluation</b><br>Jailbreak tests and graded evals that find failures before users do</td>
   </tr>
 </table>
 
-## 🛠️ Tech Stack
+The full projects are in my [portfolio](https://know-me-better-jeev.vercel.app).
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/tech-stack-light.svg">
-    <img src="assets/tech-stack-dark.svg" alt="Python, OpenAI, Anthropic, LangChain, CrewAI, FastAPI, Flask, TensorFlow, Keras, scikit-learn, Jupyter, Azure, Docker, Redis, Git, GitHub, Postman, VS Code, Linux, Windows" width="100%">
-  </picture>
-</div>
+## Side project
 
-## 📊 GitHub Analytics
+<a href="https://lumabar-rea.vercel.app"><img src="https://raw.githubusercontent.com/jeev-jo/lumabar-rea/HEAD/docs/screenshots/dock.png" width="100%" alt="The luma-ai-bar dock on Windows 11, with app icons in the middle and widgets on both sides"></a>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
-    <img src="assets/streak-dark.svg" alt="Contribution streak" width="60%">
-  </picture>
-</div>
+**[luma-ai-bar](https://github.com/jeev-jo/lumabar-rea)**: a free Windows 11 dock with 110 widgets, built with Rust and React
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg">
-    <img src="assets/github-snake-dark.svg" alt="Contribution snake" width="100%">
-  </picture>
-</div>
+## Tech stack
 
-## ⚡ Recent Activity
-
-<!--START_SECTION:activity-->
-1. 🚀 Published release [v0.2.7](https://github.com/jeev-jo/lumabar-rea/releases/tag/v0.2.7) in [jeev-jo/lumabar-rea](https://github.com/jeev-jo/lumabar-rea)
-<!--END_SECTION:activity-->
-
-## 🌱 Currently Exploring
-
-- Advanced LLM architectures &amp; multi-agent systems
-- Scalable AI pipelines &amp; production deployments
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-<div align="center">
-  <h3>🤝 Open to collaborating on AI/ML, GenAI &amp; backend projects</h3>
-  <p>
-    <a href="mailto:jeevsspace@gmail.com"><b>📫 jeevsspace@gmail.com</b></a>
-  </p>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tech-stack-light.svg">
+  <img src="assets/tech-stack-dark.svg" width="100%" alt="Python, OpenAI, Anthropic, LangChain, CrewAI, FastAPI, Flask, TensorFlow, Keras, scikit-learn, Jupyter, Azure, Docker, Redis, Git, GitHub, Postman, VS Code, Linux, Windows">
+</picture>
